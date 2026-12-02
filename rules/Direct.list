@@ -2,6 +2,53 @@
 
 # MyList
 DOMAIN-SUFFIX,789cn.cn
-DOMAIN-SUFFIX,789top.top
-#DOMAIN-SUFFIX,wordpress.org
+DOMAIN-SUFFIX,789757.xyz
+DOMAIN-SUFFIX,doubanio.com
+
+# 笔记
+DOMAIN-KEYWORD,notion
+
+#intel
+DOMAIN-SUFFIX,dsadata.intel.com
+DOMAIN-SUFFIX,intel.com
+
+# Spaceship（低价域名）
+DOMAIN-SUFFIX,spaceship.com
+
+# NexusMods（N网MOD）
+DOMAIN-KEYWORD,nexusmods.com
+
+# 游戏攻略站
+DOMAIN-SUFFIX,maxroll.gg
+
+
+
+#   GTA V Online 游戏规则
+IP-ASN,46555
+IP-CIDR,104.255.104.0/22
+IP-CIDR,164.153.136.0/22
+IP-CIDR,192.81.240.0/21
+IP-CIDR,198.133.210.0/24
+DOMAIN-SUFFIX,ros.rockstargames.com
+DOMAIN-SUFFIX,prod.ros.rockstargames.com
+DOMAIN-SUFFIX,prod.cloud.rockstargames.com
+DOMAIN-SUFFIX,prs55-prod.ros.rockstargames.com
+DOMAIN-SUFFIX,scapi.rockstargames.com
+
+# 地平线6
+DOMAIN-KEYWORD,forzamotorsport
+DOMAIN-KEYWORD,playfabapi
+DOMAIN-KEYWORD,signalr
+
+
+# 下载
+# PikPak 特殊规则
+DOMAIN-REGEX,^dl-.*\.mypikpak\.com$
+
+# 文件分享类
+DOMAIN-SUFFIX,gofile.io
+
+# Akamai CDN（大量游戏下载 / 静态资源）
+DOMAIN-SUFFIX,akamaized.net
+DOMAIN-KEYWORD,jsdelivr
 
