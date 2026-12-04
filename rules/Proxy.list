@@ -89,6 +89,9 @@ DOMAIN-SUFFIX,gtaweb.eu
 DOMAIN-SUFFIX,patreon.com
 DOMAIN-SUFFIX,mapgenie.io
 
+# nexusmods下载
+DOMAIN-SUFFIX,nexus-cdn.com
+
 # switch 游戏网站
 DOMAIN-SUFFIX,vgter.com
 DOMAIN-SUFFIX,gamer520.com
