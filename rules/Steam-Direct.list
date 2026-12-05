@@ -9,7 +9,8 @@
 #
 # 本文件供 Surge 的 RULE-SET 引用，不含策略字段；策略在引用处指定。
 
-
+# rockstargames R星游戏
+DOMAIN-SUFFIX,rockstargames.com
 
 # ═══ 游戏下载与连接管理 ═══
 # steamcontent.com 为游戏本体与更新的分发域，国内有落地节点
