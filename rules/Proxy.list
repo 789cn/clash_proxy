@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,freelancer.com
 DOMAIN-SUFFIX,hub.docker.com
 DOMAIN-SUFFIX,register.hub.docker.com
 DOMAIN-SUFFIX,files.gallery
+DOMAIN-SUFFIX,instabox.sh
 
 # greasyfork / 浏览器脚本
 DOMAIN-SUFFIX,register.greasyfork.org
@@ -79,6 +80,8 @@ DOMAIN-SUFFIX,pb.wtf
 DOMAIN-SUFFIX,bccfxs.com
 DOMAIN-KEYWORD,v2rayssr
 DOMAIN-KEYWORD,aapanel
+DOMAIN-SUFFIX,qichiyu.com
+
  
 # 游戏 / Mod / GTA / FiveM
 DOMAIN-SUFFIX,gta5-mods.com
