@@ -92,6 +92,9 @@ DOMAIN-SUFFIX,gtaweb.eu
 DOMAIN-SUFFIX,patreon.com
 DOMAIN-SUFFIX,mapgenie.io
 
+# GTA 6
+DOMAIN-SUFFIX,gameta.gg
+
 # nexusmods下载
 DOMAIN-SUFFIX,nexus-cdn.com
 
